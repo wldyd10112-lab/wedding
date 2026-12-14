@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>박지용 ♥ 이채은 결혼식에 초대합니다</title>
+  <meta property="og:title" content="박지용 ♥ 이채은 결혼식에 초대합니다" />
+  <meta property="og:description" content="2027년 4월 10일 토요일 오후 1시 | 삼성 E&A 컨벤션 홀" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-base: #F6F8F5;
+      --bg-card: #FFFFFF;
+      --bg-sage-soft: #EBF0EA;
+      --sage-light: #A5B8A3;
+      --sage-main: #6B846B;
+      --forest-dark: #283A2C;
+      --forest-sub: #475B4B;
+      --text-main: #222B24;
+      --text-muted: #68756A;
+      --border-line: #DCE3DA;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      background-color: #E5EBE3;
+      color: var(--text-main);
+      font-family: 'Gowun Batang', serif;
+      line-height: 1.8;
+      display: flex;
+      justify-content: center;
+    }
+
+    .mobile-wrap {
+      width: 100%;
+      max-width: 440px;
+      background-color: var(--bg-base);
+      min-height: 100vh;
+      box-shadow: 0 12px 40px rgba(34, 43, 36, 0.08);
+      overflow-x: hidden;
+    }
+
+    section {
+      padding: 64px 28px;
+      text-align: center;
+      border-bottom: 1px solid rgba(220, 227, 218, 0.6);
+    }
+
+    .en-label {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 12px;
+      letter-spacing: 0.26em;
+      text-transform: uppercase;
+      color: var(--sage-main);
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .sec-title {
+      font-size: 20px;
+      font-weight: 400;
+      color: var(--forest-dark);
+      letter-spacing: 0.06em;
+      margin-bottom: 32px;
+    }
+
+    /* 1. Hero Section */
+    .hero {
+      padding: 56px 24px 64px;
+      background: linear-gradient(180deg, #EEF3EC 0%, var(--bg-base) 100%);
+    }
+
+    .hero-top-date {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 14px;
+      letter-spacing: 0.25em;
+      color: var(--forest-sub);
+      margin-bottom: 24px;
+    }
+
+    .hero-names {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 32px;
+      font-weight: 500;
+      line-height: 1.25;
+      letter-spacing: 0.14em;
+      color: var(--forest-dark);
+      margin-bottom: 28px;
+    }
+
+    .hero-names .amp {
+      display: block;
+      font-style: italic;
+      font-size: 22px;
+      color: var(--sage-main);
+      margin: 4px 0;
+    }
+
+    .hero-photo-frame {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      border-radius: 160px 160px 12px 12px;
+      overflow: hidden;
+      background-color: var(--bg-sage-soft);
+      border: 1px solid var(--border-line);
+      margin-bottom: 28px;
+      box-shadow: 0 10px 28px rgba(40, 58, 44, 0.08);
+    }
+
+    .hero-photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .hero-info {
+      font-size: 14.5px;
+      color: var(--forest-sub);
+      line-height: 1.9;
+    }
+
+    .hero-info strong {
+      font-weight: 700;
+      color: var(--forest-dark);
+    }
+
+    /* 2. Invitation & Parents */
+    .poem-text {
+      font-size: 15px;
+      color: var(--text-main);
+      line-height: 2.1;
+      margin-bottom: 40px;
+      word-break: keep-all;
+    }
+
+    .parents-box {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-line);
+      border-radius: 12px;
+      padding: 26px 18px;
+      font-size: 15px;
+      line-height: 2.1;
+      color: var(--forest-dark);
+      margin-bottom: 18px;
+    }
+
+    .parents-box span.rel {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin: 0 4px;
+    }
+
+    .parents-box strong {
+      font-weight: 700;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .contact-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-line);
+      border-radius: 12px;
+      padding: 16px 12px;
+    }
+
+    .contact-role {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-bottom: 2px;
+    }
+
+    .contact-name {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--forest-dark);
+      margin-bottom: 10px;
+    }
+
+    .contact-actions {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .contact-btn {
+      text-decoration: none;
+      background-color: var(--bg-sage-soft);
+      color: var(--forest-dark);
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 12px;
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+
+    /* 3. Calendar & D-Day */
+    .cal-header {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 26px;
+      color: var(--forest-dark);
+      letter-spacing: 0.12em;
+      margin-bottom: 6px;
+    }
+
+    .cal-sub {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 24px;
+    }
+
+    .calendar-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-line);
+      border-radius: 14px;
+      padding: 22px 16px;
+      margin-bottom: 22px;
+    }
+
+    .cal-grid {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 6px 2px;
+      font-size: 13.5px;
+      font-family: 'Noto Sans KR', sans-serif;
+    }
+
+    .cal-day-name {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      padding-bottom: 10px;
+    }
+
+    .cal-day-name.sun { color: #B46A6A; }
+    .cal-day-name.sat { color: var(--sage-main); }
+
+    .cal-cell {
+      height: 36px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-main);
+      border-radius: 50%;
+    }
+
+    .cal-cell.sun { color: #B46A6A; }
+    .cal-cell.wedding-day {
+      background-color: var(--forest-dark);
+      color: #FFFFFF;
+      font-weight: 500;
+      box-shadow: 0 4px 10px rgba(40, 58, 44, 0.25);
+    }
+
+    .dday-badge {
+      display: inline-block;
+      background-color: var(--bg-sage-soft);
+      color: var(--forest-dark);
+      padding: 10px 20px;
+      border-radius: 999px;
+      font-size: 13.5px;
+    }
+
+    .dday-badge strong {
+      color: var(--sage-main);
+    }
+
+    /* 4. Gallery */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    .gallery-item {
+      aspect-ratio: 3 / 4;
+      border-radius: 8px;
+      overflow: hidden;
+      background-color: var(--bg-sage-soft);
+      cursor: pointer;
+      position: relative;
+    }
+
+    .gallery-item.wide {
+      grid-column: span 2;
+      aspect-ratio: 16 / 10;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.35s ease;
+      display: block;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.03);
+    }
+
+    /* 5. Location */
+    .venue-name {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--forest-dark);
+      margin-bottom: 6px;
+    }
+
+    .venue-addr {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+
+    .btn-copy-addr {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-line);
+      color: var(--forest-dark);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 12.5px;
+      cursor: pointer;
+      margin-bottom: 24px;
+    }
+
+    .map-box {
+      background-color: var(--bg-sage-soft);
+      border: 1px solid var(--border-line);
+      border-radius: 12px;
+      padding: 28px 16px;
+      margin-bottom: 14px;
+    }
+
+    .map-box p {
+      font-size: 13.5px;
+      color: var(--forest-sub);
+      margin-bottom: 16px;
+    }
+
+    .navi-btns {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+
+    .navi-btn {
+      text-decoration: none;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-line);
+      color: var(--forest-dark);
+      padding: 11px 6px;
+      border-radius: 8px;
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 12.5px;
+      font-weight: 500;
+      transition: background 0.2s;
+    }
+
+    .navi-btn:hover {
+      background-color: var(--forest-dark);
+      color: #fff;
+    }
+
+    .transport-info {
+      text-align: left;
+      margin-top: 24px;
+      background: var(--bg-card);
+      border-radius: 12px;
+      padding: 20px;
+      border: 1px solid var(--border-line);
+      font-size: 13.5px;
+      color: var(--forest-sub);
+    }
+
+    .transport-info h4 {
+      color: var(--forest-dark);
+      font-size: 14px;
+      margin-bottom: 4px;
+      margin-top: 12px;
+    }
+
+    .transport-info h4:first-child {
+      margin-top: 0;
+    }
+
+    /* 6. Account Accordion */
+    .acc-item {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-line);
+      border-radius: 10px;
+      margin-bottom: 12px;
+      overflow: hidden;
+      text-align: left;
+    }
+
+    .acc-header {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 16px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: 'Gowun Batang', serif;
+      font-size: 15px;
+      color: var(--forest-dark);
+      cursor: pointer;
+    }
+
+    .acc-body {
+      display: none;
+      padding: 0 20px 18px;
+      border-top: 1px solid var(--bg-sage-soft);
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 13px;
+    }
+
+    .acc-item.open .acc-body {
+      display: block;
+    }
+
+    .acc-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 14px;
+    }
+
+    .acc-copy-btn {
+      background-color: var(--bg-sage-soft);
+      border: none;
+      color: var(--forest-dark);
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+
+    /* Footer */
+    footer {
+      padding: 44px 24px 60px;
+      text-align: center;
+      background-color: #EEF3EC;
+    }
+
+    .share-btn {
+      width: 100%;
+      background-color: var(--forest-dark);
+      color: #FFFFFF;
+      border: none;
+      padding: 15px;
+      border-radius: 10px;
+      font-family: 'Gowun Batang', serif;
+      font-size: 15px;
+      letter-spacing: 0.04em;
+      cursor: pointer;
+      margin-bottom: 24px;
+    }
+
+    .copyright {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 12px;
+      letter-spacing: 0.18em;
+      color: var(--text-muted);
+    }
+
+    /* Lightbox Modal */
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(18, 24, 19, 0.94);
+      z-index: 999;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      padding: 20px;
+    }
+
+    .lightbox.active {
+      display: flex;
+    }
+
+    .lightbox img {
+      max-width: 100%;
+      max-height: 78vh;
+      border-radius: 6px;
+      object-fit: contain;
+    }
+
+    .lb-controls {
+      margin-top: 18px;
+      display: flex;
+      gap: 20px;
+      align-items: center;
+      color: #fff;
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 13px;
+    }
+
+    .lb-btn {
+      background: rgba(255, 255, 255, 0.14);
+      border: none;
+      color: #fff;
+      padding: 8px 16px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 28px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--forest-dark);
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 999px;
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 13px;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.3s ease;
+      z-index: 1000;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+  </style>
+</head>
+<body>
+  <div class="mobile-wrap">
+    <!-- 1. Hero -->
+    <section class="hero">
+      <div class="hero-top-date">2027 . 04 . 10</div>
+      <h1 class="hero-names">
+        PARK JIYONG
+        <span class="amp">&amp;</span>
+        LEE CHAEEUN
+      </h1>
+      <div class="hero-photo-frame">
+        <img src="photo2.jpg" alt="박지용 이채은 웨딩 메인" onerror="this.src='https://placehold.co/600x750/DCE3DA/475B4B?text=photo2.jpg'" />
+      </div>
+      <div class="hero-info">
+        <strong>2027년 4월 10일 토요일 오후 1시</strong><br />
+        삼성 E&amp;A 컨벤션 홀
+      </div>
+    </section>
+
+    <!-- 2. Invitation -->
+    <section>
+      <span class="en-label">Invitation</span>
+      <h2 class="sec-title">소중한 분들을 초대합니다</h2>
+      <p class="poem-text">
+        같은 출발선에서 나란히 걸음을 맞춘 인연으로 만나,<br />
+        함께 몇 번의 계절을 지나며<br />
+        누구보다 서로를 깊이 이해하는 사람이 되었습니다.<br /><br />
+        이제는 무수한 계절을 함께하며<br />
+        같이 행복하려 합니다.<br />
+        소중한 날, 귀한 걸음으로 축복해 주시면<br />
+        더없는 기쁨으로 간직하겠습니다.
+      </p>
+
+      <div class="parents-box">
+        <div>
+          <strong>박이현 · 이민숙</strong><span class="rel">의 장남</span> <strong>지용</strong>
+        </div>
+        <div>
+          <strong>이곤희 · 원영옥</strong><span class="rel">의 차녀</span> <strong>채은</strong>
+        </div>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-card">
+          <div class="contact-role">신랑</div>
+          <div class="contact-name">박지용</div>
+          <div class="contact-actions">
+            <a class="contact-btn" href="tel:010-2208-6557">전화</a>
+            <a class="contact-btn" href="sms:010-2208-6557">문자</a>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-role">신부</div>
+          <div class="contact-name">이채은</div>
+          <div class="contact-actions">
+            <a class="contact-btn" href="tel:010-6437-7556">전화</a>
+            <a class="contact-btn" href="sms:010-6437-7556">문자</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Calendar -->
+    <section>
+      <span class="en-label">Wedding Day</span>
+      <div class="cal-header">2027. 04</div>
+      <div class="cal-sub">4월 10일 토요일 오후 1시</div>
+
+      <div class="calendar-card">
+        <div class="cal-grid" id="calendarGrid"></div>
+      </div>
+
+      <div class="dday-badge" id="ddayText">
+        지용 ♥ 채은의 결혼식까지 <strong id="ddayCount">D-Day</strong>
+      </div>
+    </section>
+
+    <!-- 4. Gallery -->
+    <section>
+      <span class="en-label">Gallery</span>
+      <h2 class="sec-title">우리의 순간들</h2>
+      <div class="gallery-grid" id="galleryGrid">
+        <div class="gallery-item wide" onclick="openLightbox(0)">
+          <img src="photo1.jpg" alt="웨딩 사진 1" onerror="this.src='https://placehold.co/800x500/DCE3DA/475B4B?text=photo1.jpg'" />
+        </div>
+        <div class="gallery-item" onclick="openLightbox(1)">
+          <img src="photo2.jpg" alt="웨딩 사진 2" onerror="this.src='https://placehold.co/600x800/DCE3DA/475B4B?text=photo2.jpg'" />
+        </div>
+        <div class="gallery-item" onclick="openLightbox(2)">
+          <img src="photo3.jpg" alt="웨딩 사진 3" onerror="this.src='https://placehold.co/600x800/DCE3DA/475B4B?text=photo3.jpg'" />
+        </div>
+        <div class="gallery-item" onclick="openLightbox(3)">
+          <img src="photo4.jpg" alt="웨딩 사진 4" onerror="this.src='https://placehold.co/600x800/DCE3DA/475B4B?text=photo4.jpg'" />
+        </div>
+        <div class="gallery-item" onclick="openLightbox(4)">
+          <img src="photo5.jpg" alt="웨딩 사진 5" onerror="this.src='https://placehold.co/600x800/DCE3DA/475B4B?text=photo5.jpg'" />
+        </div>
+        <div class="gallery-item wide" onclick="openLightbox(5)">
+          <img src="photo6.jpg" alt="웨딩 사진 6" onerror="this.src='https://placehold.co/800x500/DCE3DA/475B4B?text=photo6.jpg'" />
+        </div>
+        <div class="gallery-item wide" onclick="openLightbox(6)">
+          <img src="photo7.jpg" alt="웨딩 사진 7" onerror="this.src='https://placehold.co/800x500/DCE3DA/475B4B?text=photo7.jpg'" />
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Location -->
+    <section>
+      <span class="en-label">Location</span>
+      <h2 class="sec-title">오시는 길</h2>
+      <div class="venue-name">삼성 E&amp;A 컨벤션 홀</div>
+      <div class="venue-addr">서울특별시 강동구 상일로6길 26</div>
+      <button class="btn-copy-addr" onclick="copyText('서울특별시 강동구 상일로6길 26', '주소가 복사되었습니다.')">
+        주소 복사하기
+      </button>
+
+      <div class="map-box">
+        <p>원하시는 지도 앱을 선택하시면 길안내가 시작됩니다.</p>
+        <div class="navi-btns">
+          <a class="navi-btn" href="https://map.naver.com/p/search/서울특별시%20강동구%20상일로6길%2026" target="_blank" rel="noopener">네이버지도</a>
+          <a class="navi-btn" href="https://map.kakao.com/link/search/서울특별시%20강동구%20상일로6길%2026" target="_blank" rel="noopener">카카오맵</a>
+          <a class="navi-btn" href="https://apis.openapi.sk.com/tmap/app/routes?appKey=&name=삼성E%26A컨벤션홀&lon=127.1755&lat=37.5478" target="_blank" rel="noopener">티맵</a>
+        </div>
+      </div>
+
+      <div class="transport-info">
+        <h4>지하철 안내</h4>
+        <p>5호선 상일동역 하차 후 도보 또는 셔틀 이용 (상세 출구 번호 추후 기입)</p>
+        <h4>주차 안내</h4>
+        <p>건물 내 지하주차장 이용 가능 (하객 무료 주차 안내 추후 기입)</p>
+      </div>
+    </section>
+
+    <!-- 6. Account -->
+    <section>
+      <span class="en-label">Account</span>
+      <h2 class="sec-title">마음 전하실 곳</h2>
+
+      <div class="acc-item" id="accGroom">
+        <button class="acc-header" onclick="toggleAcc('accGroom')">
+          <span>신랑 측 계좌번호 보기</span>
+          <span>▾</span>
+        </button>
+        <div class="acc-body">
+          <div class="acc-row">
+            <div>
+              <div style="color: var(--text-muted); font-size: 12px;">신랑 박지용</div>
+              <div>iM뱅크 508124305142</div>
+            </div>
+            <button class="acc-copy-btn" onclick="copyText('508124305142', '신랑 계좌번호가 복사되었습니다.')">복사</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item" id="accBride">
+        <button class="acc-header" onclick="toggleAcc('accBride')">
+          <span>신부 측 계좌번호 보기</span>
+          <span>▾</span>
+        </button>
+        <div class="acc-body">
+          <div class="acc-row">
+            <div>
+              <div style="color: var(--text-muted); font-size: 12px;">신부 이채은</div>
+              <div>카카오뱅크 3333064644788</div>
+            </div>
+            <button class="acc-copy-btn" onclick="copyText('3333064644788', '신부 계좌번호가 복사되었습니다.')">복사</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <button class="share-btn" onclick="copyText(window.location.href, '청첩장 링크가 복사되었습니다.')">
+        청첩장 링크 복사하기
+      </button>
+      <div class="copyright">PARK JIYONG &amp; LEE CHAEEUN · 2027.04.10</div>
+    </footer>
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+    <img id="lbImg" src="" alt="확대 사진" />
+    <div class="lb-controls" onclick="event.stopPropagation()">
+      <button class="lb-btn" onclick="changePhoto(-1)">‹ 이전</button>
+      <span id="lbCounter">1 / 7</span>
+      <button class="lb-btn" onclick="changePhoto(1)">다음 ›</button>
+      <button class="lb-btn" onclick="closeLightbox()">닫기 ✕</button>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast">복사되었습니다.</div>
+
+  <script>
+    (function renderCalendar() {
+      const grid = document.getElementById('calendarGrid');
+      const days = ['SUN', 'MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT'];
+      days.forEach((d, i) => {
+        const el = document.createElement('div');
+        el.className = 'cal-day-name' + (i === 0 ? ' sun' : i === 6 ? ' sat' : '');
+        el.textContent = d;
+        grid.appendChild(el);
+      });
+
+      const firstDay = new Date(2027, 3, 1).getDay();
+      const lastDate = 30;
+
+      for (let i = 0; i < firstDay; i++) {
+        grid.appendChild(document.createElement('div'));
+      }
+
+      for (let date = 1; date <= lastDate; date++) {
+        const cell = document.createElement('div');
+        const dayOfWeek = (firstDay + date - 1) % 7;
+        cell.className = 'cal-cell' + (dayOfWeek === 0 ? ' sun' : '') + (date === 10 ? ' wedding-day' : '');
+        cell.textContent = date;
+        grid.appendChild(cell);
+      }
+    })();
+
+    (function updateDday() {
+      const wedding = new Date('2027-04-10T00:00:00');
+      const today = new Date();
+      today.setHours(0, 0, 0, 0);
+      const diff = Math.ceil((wedding - today) / (1000 * 60 * 60 * 24));
+      const countEl = document.getElementById('ddayCount');
+      if (diff > 0) countEl.textContent = `D-${diff}`;
+      else if (diff === 0) countEl.textContent = 'D-Day (오늘입니다)';
+      else countEl.textContent = `D+${Math.abs(diff)}`;
+    })();
+
+    function toggleAcc(id) {
+      document.getElementById(id).classList.toggle('open');
+    }
+
+    function copyText(text, msg) {
+      navigator.clipboard.writeText(text).then(() => {
+        const toast = document.getElementById('toast');
+        toast.textContent = msg;
+        toast.classList.add('show');
+        setTimeout(() => toast.classList.remove('show'), 2200);
+      });
+    }
+
+    const photos = ['photo1.jpg', 'photo2.jpg', 'photo3.jpg', 'photo4.jpg', 'photo5.jpg', 'photo6.jpg', 'photo7.jpg'];
+    let currentIdx = 0;
+
+    function openLightbox(idx) {
+      currentIdx = idx;
+      updateLightbox();
+      document.getElementById('lightbox').classList.add('active');
+    }
+
+    function closeLightbox(e) {
+      if (!e || e.target.id === 'lightbox') {
+        document.getElementById('lightbox').classList.remove('active');
+      }
+    }
+
+    function changePhoto(step) {
+      currentIdx = (currentIdx + step + photos.length) % photos.length;
+      updateLightbox();
+    }
+
+    function updateLightbox() {
+      document.getElementById('lbImg').src = photos[currentIdx];
+      document.getElementById('lbCounter').textContent = `${currentIdx + 1} / ${photos.length}`;
+    }
+  </script>
+</body>
+</html>
